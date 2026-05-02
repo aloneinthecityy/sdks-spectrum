@@ -1,0 +1,31 @@
+{
+  "name": "spectrum-browser-sdk",
+  "version": "1.0.0",
+  "description": "Browser SDK for Spectrum RUM monitoring",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+
+  },
+  "keywords": ["rum", "monitoring", "performance", "spectrum", "observability"],
+  "author": "mariafeiavampira",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aloneinthecityy/sdks-spectrum",
+    "directory": "sdk-browser"
+  },
+  "dependencies": {
+    "axios": "^1.x.x"
+  },
+  "devDependencies": {
+    "typedoc": "^0.28.19",
+    "typescript": "^5.9.3"
+  }
+}
